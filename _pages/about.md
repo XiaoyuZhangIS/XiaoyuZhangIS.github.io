@@ -17,7 +17,7 @@ redirect_from:
 
 # About Me
 <span class='anchor' id='about-me'></span>
-I am a first-year PhD student in Information Systems at the University of Auckland Business School. My current research focuses on Human-Computer Interaction, Social Media, and Health Informatics.
+I am a first-year PhD student in Management Information Systems at the University of Illinois Chicago. My current research focuses on Human-Computer Interaction, Social Media, and Digital Platforms.
 
 Prior to starting my doctoral studies, I completed my Research Master of Management (Major in Information Science) at Nanjing University in 2024, supervised by Prof. Qinghua Zhu. 
 
@@ -30,7 +30,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 -->
 
 ## News
-- *2025.03*: &nbsp;🎓 Started my first year as a PhD student at the University of Auckland Business School
+- *2026.08*: &nbsp;🎓 Started my first year as a PhD student
 - *2024.12*: &nbsp;🎉 Attended ICIS (International Conference on Information Systems) 2024 and presented a paper, Bangkok, Thailand
 - *2024.08*: &nbsp;🎉 Attended ISIC (The Information Seeking in Context Conference) 2024 and presented a paper, Aalborg, Denmark
 - *2024.06*: &nbsp;🎓 Graduated with Research Master of Management from Nanjing University
@@ -132,7 +132,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 # 🏅 Honors & Awards
 - *2024* ICIS 2024 Scholarship Program
 - *2024* Outstanding Graduates of Nanjing University (Distinguished)
-<!-- *2023* Chinese National Scholarship (Top 0.2% nationwide, ¥20,000)-->
+- *2023* Chinese National Scholarship (Top 0.2% nationwide, ¥20,000)
 - *2023* Outstanding Graduate Student of Nanjing University (Distinguished)
 - *2023* Nanjing University Graduate First-Class Academic Scholarship (¥12,000)
 - *2022* Nanjing University Graduate First-Class Academic Scholarship (¥12,000)
@@ -176,28 +176,30 @@ I am passionate about learning new things and embracing challenges. Outside of a
 ## Student Volunteer
 - International Conference on Information Systems (ICIS 2025, 2024)
 
+<!--
 ## Research Assistant
 - Research Assistant, University of Auckland Business School, Info Systems & Operations Mgmt, New Zealand (June 2025 - July 2025)
+-->
   
 
 # 📓 Teaching {#teaching}
 ## Teaching Assistant
+<!--
 ### University of Auckland (2025 - present)
 - **BUSINFO 700: Analysis of Business Problems** (2025 Quarter Four)<br>
   *Graduate Course (Master of Business Analytics)*
 - **BUSAN 200: Business Analytics** (2025 Semester Two)<br>
   *Undergraduate Course (Bachelor of Commerce)*
-
+-->
 ### Nanjing University (2021 - 2023)
 - **Information Analysis** (2023 Spring, 2022 Fall, 2022 Spring)
 - **Information Society and Information Management** (2021 Fall)
 
-<!--
 # 💻 Internships
 - *2022.09 - 2022.11*, **SAAS Product Design Intern**, Transwarp, China
 - *2020.09 - 2021.03*, **AI Product Design Intern**, SenseTime, China  
 - *2019.01 - 2019.03*, **System Development Intern**, Disonmed, China
--->
+  
 # ✉️ Contact {#contact}
-Whether it's about research, potential collaborations, or just to connect, feel free to reach out via the email x.zhang[at]auckland.ac.nz  :)
+Whether it's about research, potential collaborations, or just to connect, feel free to reach out via the email  :)
 
