@@ -26,7 +26,7 @@ author:
   avatar           : "images/IMG_20240610_000522.jpg"
   bio              : ""
   location         : "Chicago, IL, USA"
-timezone           : "America/Chicago"
+  timezone         : "America/Chicago"
   show_time        : true               
   employer         :
   pubmed           : 
