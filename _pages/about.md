@@ -204,13 +204,13 @@ I am passionate about learning new things and embracing challenges. Outside of a
 
 ### University of Illinois Chicago (2026 - present)
 
-- **IDS 534: Project Management** (2026 Fall)
-- **IDS 535: Vendor Management** (2026 Fall)
+- IDS 534: Project Management (2026 Fall)
+- IDS 535: Vendor Management (2026 Fall)
 
 ### Nanjing University (2021 - 2023)
 
-- **Information Analysis** (2023 Spring, 2022 Fall, 2022 Spring)
-- **Information Society and Information Management** (2021 Fall)
+- Information Analysis (2023 Spring, 2022 Fall, 2022 Spring)
+- Information Society and Information Management (2021 Fall)
 
 # 💻 Internships
 - *2022.09 - 2022.11*, **SAAS Product Design Intern**, Transwarp, China
