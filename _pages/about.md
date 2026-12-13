@@ -132,10 +132,14 @@ I am passionate about learning new things and embracing challenges. Outside of a
 -->
 
 # 🏅 Honors & Awards
+- *2026* Epic Cosmos Datathon Winner
+- *2026* University of Illinois Chicago Graduate College Doctoral Fellowship
+- *2026* University of Illinois Chicago Doctoral Scholarship
 - *2024* ICIS 2024 Scholarship Program
-- *2024* Outstanding Graduates of Nanjing University (Distinguished)
+- *2024* Outstanding Graduate of Nanjing University (Distinguished)
 - *2023* Chinese National Scholarship (Top 0.2% nationwide, ¥20,000)
 - *2023* Outstanding Graduate Student of Nanjing University (Distinguished)
+- *2023* International Academic Travel and Exchange Grant, School of Information Management, Nanjing University
 - *2023* Nanjing University Graduate First-Class Academic Scholarship (¥12,000)
 - *2022* Nanjing University Graduate First-Class Academic Scholarship (¥12,000)
 - *2021* Nanjing University Graduate First-Class Academic Scholarship (¥10,000)
@@ -143,7 +147,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 - *2019* Zhen Xing International Exchange Scholarship (¥40,000)
 - *2019* Nanjing University Art and Cultural Creativity Scholarship (¥6,000)
 - *2019* Academic Achievement Award and Scholarship for Nanjing University (¥4,000)
-- *2018* Outstanding Graduate of School of Information Management, Nanjing University
+- *2018* Outstanding Student of School of Information Management, Nanjing University
 - *2018* Outstanding Student of Social Practice in Nanjing University
 - *2018* Nanjing University Volunteer Star of the Year 2017
 - *2017* Outstanding Volunteers of the Red Cross Society at Nanjing University
