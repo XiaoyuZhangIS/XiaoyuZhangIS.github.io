@@ -52,7 +52,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 
 - Jia, M., Zhao, Y. C.\*, & **Zhang, X.** (2026). Navigating the perceived credibility and adoption of AI-generated review summaries in online shopping: An affordance perspective. Information Processing & Management, 63(2), 104404. [https://doi.org/10.1016/j.ipm.2025.104404](https://doi.org/10.1016/j.ipm.2025.104404) 
 
-- Liu, T., **Zhang, X.**, Song, X., & Zhu, Q.\* (2025). Developing a minimum dataset for smart aged care service platforms in China. *Health Information Management Journal*. [https://doi.org/10.1177/18333583251327663](https://doi.org/10.1177/18333583251327663)
+- Liu, T., **Zhang, X.**, Song, X., & Zhu, Q.\* (2026). Developing a minimum dataset for smart aged care service platforms in China. *Health Information Management Journal*, 55(2), 259–272. [https://doi.org/10.1177/18333583251327663](https://doi.org/10.1177/18333583251327663)
 
 - Jia, M., Zhao, Y.C.\*, **Zhang, X.**, & Wu, D. (2025). "That looks like something I would do": understanding humanities researchers' digital hoarding behaviors in digital scholarship. *Journal of Documentation*. 81(1). 24-55. [https://doi.org/10.1108/JD-01-2024-0004](https://doi.org/10.1108/JD-01-2024-0004) 
 
@@ -66,7 +66,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 
 - Jia, M., Zhao, Y. C., Zhang, Y., **Zhang, X.** & Song, S (2025). Perceived Values, Attitudes, and Behavioral Responses of Knowledge Creators towards Generative AI in the Context of Human-AI Competition. *Journal of the China Society for Scientific and Technical Information*. 44(5): 609-628. [https://qbxb.istic.ac.cn/CN/10.3772/j.issn.1000-0135.2025.05.008](https://qbxb.istic.ac.cn/CN/10.3772/j.issn.1000-0135.2025.05.008) (In Chinese)
   
-- Jia, M., **Zhang, X.**, & Zhao, Y.C.\* (2024). Increasing your knowledge? The impact of multicommunication and multimodal display in pan-knowledge live streaming on users' knowledge adoption and continuous engagement. *Documentation, Information and Knowledge*. [http://kns.cnki.net/kcms/detail/42.1085.G2.20240607.1416.002.html](http://kns.cnki.net/kcms/detail/42.1085.G2.20240607.1416.002.html) (In Chinese)
+- Jia, M., **Zhang, X.**, & Zhao, Y.C.\* (2025). Increasing your knowledge? The impact of multicommunication and multimodal display in pan-knowledge live streaming on users' knowledge adoption and continuous engagement. *Documentation, Information and Knowledge*, 42(3), 131–144, 158. [http://kns.cnki.net/kcms/detail/42.1085.G2.20240607.1416.002.html](http://kns.cnki.net/kcms/detail/42.1085.G2.20240607.1416.002.html) (In Chinese)
 
 - Liu, T., Wang, Y., **Zhang, X.**, Song, X.\*, & Zhu, Q. (2024). Research on the construction of the data resource demand model for the service ecosystem of China's smart aging service platform. *Library and Information Service*. 68(16), 3-16. [https://doi.org/10.13266/j.issn.0252-3116.2024.16.001](https://doi.org/10.13266/j.issn.0252-3116.2024.16.001) (In Chinese)
 
