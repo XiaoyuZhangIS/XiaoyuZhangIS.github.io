@@ -165,8 +165,8 @@ I am passionate about learning new things and embracing challenges. Outside of a
 # 📋 Academic Service & Engagement
 
 ## Journal Reviewing
-- International Journal of Human–Computer Interaction (2025)
-- Electronic Commerce Research (2025)
+- International Journal of Human–Computer Interaction
+- Electronic Commerce Research
 - Journal of Medical Internet Research
 - Information Research
 - The Humanistic Psychologist
