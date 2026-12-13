@@ -191,6 +191,9 @@ I am passionate about learning new things and embracing challenges. Outside of a
 - **BUSAN 200: Business Analytics** (2025 Semester Two)<br>
   *Undergraduate Course (Bachelor of Commerce)*
 -->
+### University of Illinois Chicago (2026 - present)
+- **IDS 534: Project Management**
+- **IDS 535: Vendor Management**
 ### Nanjing University (2021 - 2023)
 - **Information Analysis** (2023 Spring, 2022 Fall, 2022 Spring)
 - **Information Society and Information Management** (2021 Fall)
