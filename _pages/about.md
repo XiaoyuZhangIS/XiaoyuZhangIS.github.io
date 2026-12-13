@@ -30,10 +30,10 @@ I am passionate about learning new things and embracing challenges. Outside of a
 -->
 
 ## News
-- *2026.08*: &nbsp;🎓 Started my first year as a PhD student
+<!-- - *2026.08*: &nbsp;🎓 Started my first year as a PhD student -->
 - *2024.12*: &nbsp;🎉 Attended ICIS (International Conference on Information Systems) 2024 and presented a paper, Bangkok, Thailand
 - *2024.08*: &nbsp;🎉 Attended ISIC (The Information Seeking in Context Conference) 2024 and presented a paper, Aalborg, Denmark
-- *2024.06*: &nbsp;🎓 Graduated with Research Master of Management from Nanjing University
+<!-- - *2024.06*: &nbsp;🎓 Graduated with Research Master of Management from Nanjing University -->
 - *2024.04*: &nbsp;🎉 Attended iConference 2024 and presented a poster, Changchun, China
 - *2023.11*: &nbsp;🎉 Attended ASIS&T Annual Meeting 2023 and presented a poster, London, UK
 - *2023.07*: &nbsp;🎉 Attended PACIS (Pacific Asia Conference on Information Systems) 2023 and presented a paper, Nanchang, China
@@ -61,6 +61,8 @@ I am passionate about learning new things and embracing challenges. Outside of a
 - **Zhang, X.**\*, Zhu, S., Zhao, Y. C., Jia, M., & Zhu, Q. (2024). Engaging with AI painting: exploring motivations and challenges in laypeople's creative information practices. *Information Research an International Electronic Journal*, 29(2), 680–700. [https://doi.org/10.47989/ir292856](https://doi.org/10.47989/ir292856)
 
 - Jia, M., Zhao, Y. C.\*, Song, S., **Zhang, X.**, Wu, D., & Li, J. (2024). How vicarious learning increases users' knowledge adoption in live streaming: The roles of parasocial interaction, social media affordances, and knowledge consensus. *Information Processing & Management*, 61(2), 103599. [https://doi.org/10.1016/j.ipm.2023.103599](https://doi.org/10.1016/j.ipm.2023.103599) 
+
+- Zhang, M., Zhao, Y. C.*, Jia, M., & **Zhang, X.** (2026). Research on the mechanism of digital gig workers' algorithmic resistance behavior under algorithm management. *Library and Information Service*, 70(14), 14–26. [https://www.lis.ac.cn/CN/10.13266/j.issn.0252-3116.2026.14.002](https://www.lis.ac.cn/CN/10.13266/j.issn.0252-3116.2026.14.002) (In Chinese)
 
 - Jia, M., Zhao, Y. C., Zhang, Y., **Zhang, X.** & Song, S (2025). Perceived Values, Attitudes, and Behavioral Responses of Knowledge Creators towards Generative AI in the Context of Human-AI Competition. *Journal of the China Society for Scientific and Technical Information*. 44(5): 609-628. [https://qbxb.istic.ac.cn/CN/10.3772/j.issn.1000-0135.2025.05.008](https://qbxb.istic.ac.cn/CN/10.3772/j.issn.1000-0135.2025.05.008) (In Chinese)
   
@@ -165,13 +167,19 @@ I am passionate about learning new things and embracing challenges. Outside of a
 ## Journal Reviewing
 - International Journal of Human–Computer Interaction (2025)
 - Electronic Commerce Research (2025)
+- Journal of Medical Internet Research
+- Information Research
+- The Humanistic Psychologist
+- The Gerontologist
 
 ## Conference Reviewing
 - International Conference on Information Systems (ICIS 2025, 2024)
 - American Conference on Information Systems (AMCIS 2025, 2024)
+- European Conference on Information Systems (ECIS)
 - Pacific Asia Conference on Information Systems (PACIS 2023)
 - The 86th Annual Meeting of the Association for Information Science and Technology (ASIS&T 2023)
 - The 16th China Summer Workshop on Information Management (CSWIM 2023)
+- ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI)
 
 ## Student Volunteer
 - International Conference on Information Systems (ICIS 2025, 2024)
@@ -183,7 +191,9 @@ I am passionate about learning new things and embracing challenges. Outside of a
   
 
 # 📓 Teaching {#teaching}
+
 ## Teaching Assistant
+
 <!--
 ### University of Auckland (2025 - present)
 - **BUSINFO 700: Analysis of Business Problems** (2025 Quarter Four)<br>
@@ -191,10 +201,14 @@ I am passionate about learning new things and embracing challenges. Outside of a
 - **BUSAN 200: Business Analytics** (2025 Semester Two)<br>
   *Undergraduate Course (Bachelor of Commerce)*
 -->
+
 ### University of Illinois Chicago (2026 - present)
-- **IDS 534: Project Management**
-- **IDS 535: Vendor Management**
+
+- **IDS 534: Project Management** (2026 Fall)
+- **IDS 535: Vendor Management** (2026 Fall)
+
 ### Nanjing University (2021 - 2023)
+
 - **Information Analysis** (2023 Spring, 2022 Fall, 2022 Spring)
 - **Information Society and Information Management** (2021 Fall)
 
