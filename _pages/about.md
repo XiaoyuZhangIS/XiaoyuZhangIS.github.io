@@ -181,11 +181,11 @@ I am passionate about learning new things and embracing challenges. Outside of a
 ## Conference Reviewing
 - International Conference on Information Systems (ICIS 2025, 2024)
 - American Conference on Information Systems (AMCIS 2025, 2024)
-- European Conference on Information Systems (ECIS)
+- European Conference on Information Systems (ECIS 2026)
 - Pacific Asia Conference on Information Systems (PACIS 2023)
 - The 86th Annual Meeting of the Association for Information Science and Technology (ASIS&T 2023)
 - The 16th China Summer Workshop on Information Management (CSWIM 2023)
-- ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI)
+- ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI 2026)
 
 ## Student Volunteer
 - International Conference on Information Systems (ICIS 2025, 2024)
