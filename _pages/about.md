@@ -148,7 +148,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 
 
 # 📖 Educations
-- *2025.03 - present*, **PhD in Information Systems**, University of Auckland Business School, Auckland, New Zealand
+- *2026.08 - present*, **PhD in Management Information Systems**, College of Business Administration, University of Illinois Chicago, USA
 - *2021.09 - 2024.06*, **Research Master of Management (Information Science)**, School of Information Management, Nanjing University, China
   - Supervisor: Prof. Qinghua Zhu
 - *2017.09 - 2021.06*, **Bachelor of Management (Information Management and Information System)**, School of Information Management, Nanjing University, China
