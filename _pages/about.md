@@ -58,7 +58,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 
 - Jia, M., Zhao, Y.C.\*, **Zhang, X.**, & Wu, D. (2025). "That looks like something I would do": understanding humanities researchers' digital hoarding behaviors in digital scholarship. *Journal of Documentation*. 81(1). 24-55. [https://doi.org/10.1108/JD-01-2024-0004](https://doi.org/10.1108/JD-01-2024-0004) 
 
-- Jia, M., Zhao, Y. C., & **Zhang, X.** (2025). Will potential threats persist? Attitudes and behavioral responses of creative professionals toward GenAI. *Information Research an International Electronic Journal*, 30 (iConf), 1073–1083. [https://doi.org/10.47989/ir30iConf47098](https://doi.org/10.47989/ir30iConf47098)
+- Jia, M., Zhao, Y. C., & **Zhang, X.** (2025). Will potential threats persist? Attitudes and behavioral responses of creative professionals toward GenAI. *Information Research an International Electronic Journal*, 30(iConf), 1073–1083. (Proceedings of iConference 2025) [https://doi.org/10.47989/ir30iConf47098](https://doi.org/10.47989/ir30iConf47098)
 
 - **Zhang, X.**\*, Zhu, S., Zhao, Y. C., Jia, M., & Zhu, Q. (2024). Engaging with AI painting: exploring motivations and challenges in laypeople's creative information practices. *Information Research an International Electronic Journal*, 29(2), 680–700. [https://doi.org/10.47989/ir292856](https://doi.org/10.47989/ir292856)
 
@@ -155,7 +155,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 - *2017* Outstanding Volunteers of the Red Cross Society at Nanjing University
 
 
-# 📖 Educations
+# 📖 Education
 - *2026.08 - present*, **PhD in Management Information Systems**, College of Business Administration, University of Illinois Chicago, USA
 - *2021.09 - 2024.06*, **Research Master of Management (Information Science)**, School of Information Management, Nanjing University, China
   - Supervisor: Prof. Qinghua Zhu
