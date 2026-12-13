@@ -62,7 +62,7 @@ I am passionate about learning new things and embracing challenges. Outside of a
 
 - Jia, M., Zhao, Y. C.\*, Song, S., **Zhang, X.**, Wu, D., & Li, J. (2024). How vicarious learning increases users' knowledge adoption in live streaming: The roles of parasocial interaction, social media affordances, and knowledge consensus. *Information Processing & Management*, 61(2), 103599. [https://doi.org/10.1016/j.ipm.2023.103599](https://doi.org/10.1016/j.ipm.2023.103599) 
 
-- Zhang, M., Zhao, Y. C.*, Jia, M., & **Zhang, X.** (2026). Research on the mechanism of digital gig workers' algorithmic resistance behavior under algorithm management. *Library and Information Service*, 70(14), 14–26. [https://www.lis.ac.cn/CN/10.13266/j.issn.0252-3116.2026.14.002](https://www.lis.ac.cn/CN/10.13266/j.issn.0252-3116.2026.14.002) (In Chinese)
+- Zhang, M., Zhao, Y. C.\*, Jia, M., & **Zhang, X.** (2026). Research on the mechanism of digital gig workers' algorithmic resistance behavior under algorithm management. *Library and Information Service*, 70(14), 14–26. [https://www.lis.ac.cn/CN/10.13266/j.issn.0252-3116.2026.14.002](https://www.lis.ac.cn/CN/10.13266/j.issn.0252-3116.2026.14.002) (In Chinese)
 
 - Jia, M., Zhao, Y. C., Zhang, Y., **Zhang, X.** & Song, S (2025). Perceived Values, Attitudes, and Behavioral Responses of Knowledge Creators towards Generative AI in the Context of Human-AI Competition. *Journal of the China Society for Scientific and Technical Information*. 44(5): 609-628. [https://qbxb.istic.ac.cn/CN/10.3772/j.issn.1000-0135.2025.05.008](https://qbxb.istic.ac.cn/CN/10.3772/j.issn.1000-0135.2025.05.008) (In Chinese)
   
